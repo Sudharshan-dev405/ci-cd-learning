@@ -14,6 +14,14 @@ app.get("/", (req: Request, res: Response) => {
   return res.send("It's working 🙌");
 });
 
+app.get('/about', (req, res) => {
+    res.send(`
+        <h1>About Us</h1>
+        <p>Welcome to our application!</p>
+        <p>This is a simple Express.js about page.</p>
+    `);
+});
+
 
 
 
